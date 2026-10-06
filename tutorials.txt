@@ -1,0 +1,6 @@
+C++ Basics|The Cherno|15|20|1200|https://www.youtube.com/watch?v=vLnPwxZdW4Y
+OOP Concepts|Neso Academy|20|30|903|https://www.youtube.com/watch?v=pTB0EiLXUC8
+STL Vector|CodeBeauty|16|35|803|https://www.youtube.com/watch?v=HcESuwmlHEY
+Smart Pointers|CppCon|30|10|1501|https://www.youtube.com/watch?v=YokY6HzLkXs
+Qt Widgets|ProgrammingKnowledge|25|45|700|https://www.youtube.com/watch?v=I96uPDifZ1w
+python|eu|12|12|1|link1
